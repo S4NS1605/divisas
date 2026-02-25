@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Convertidor de Divisas</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <div class="contenedor">
+        <h1>Convertir desde COP</h1>
+        <input type="number" id="valor" placeholder="Cantidad en pesos (COP)">
+        
+        <select id="opcionesDivisas">
+            <option value="">Cargando divisas...</option>
+        </select>
+
+        <button onclick="convertir()">Convertir</button>
+        <p id="resultado"></p>
+    </div>
+
+    <script src="convertir.js"></script>
+</body>
+</html>
